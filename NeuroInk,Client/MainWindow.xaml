@@ -1,0 +1,8 @@
+﻿<Window x:Class="NeuroInk.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="NeuroInk - Canvas Test" Height="600" Width="800">
+    <Grid>
+        <InkCanvas x:Name="MyInkCanvas" Background="WhiteSmoke" StrokeCollected="MyInkCanvas_StrokeCollected"/>
+    </Grid>
+</Window>

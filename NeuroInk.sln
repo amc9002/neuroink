@@ -1,9 +1,13 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36915.13 d17.14
+VisualStudioVersion = 17.14.36915.13
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NeuroInk", "NeuroInk\NeuroInk.csproj", "{6DEAFB49-6A79-4118-ABC9-53E05A9AF877}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NeuroInk.Api", "NeuroInk.Api\NeuroInk.Api.csproj", "{D5349E1E-B923-479C-8BA2-6AAC89D88200}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NeuroInk.Client", "NeuroInk,Client\NeuroInk.Client.csproj", "{9F7B966B-204A-D2FE-4E77-84EF1BB2C62C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NeuroInk.Shared", "NeuroInk.Shared\NeuroInk.Shared.csproj", "{327EC8FB-98EC-42BF-9C7F-5836719AC799}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -11,10 +15,18 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{6DEAFB49-6A79-4118-ABC9-53E05A9AF877}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{6DEAFB49-6A79-4118-ABC9-53E05A9AF877}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{6DEAFB49-6A79-4118-ABC9-53E05A9AF877}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{6DEAFB49-6A79-4118-ABC9-53E05A9AF877}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D5349E1E-B923-479C-8BA2-6AAC89D88200}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D5349E1E-B923-479C-8BA2-6AAC89D88200}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D5349E1E-B923-479C-8BA2-6AAC89D88200}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D5349E1E-B923-479C-8BA2-6AAC89D88200}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9F7B966B-204A-D2FE-4E77-84EF1BB2C62C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9F7B966B-204A-D2FE-4E77-84EF1BB2C62C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9F7B966B-204A-D2FE-4E77-84EF1BB2C62C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9F7B966B-204A-D2FE-4E77-84EF1BB2C62C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{327EC8FB-98EC-42BF-9C7F-5836719AC799}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{327EC8FB-98EC-42BF-9C7F-5836719AC799}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{327EC8FB-98EC-42BF-9C7F-5836719AC799}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{327EC8FB-98EC-42BF-9C7F-5836719AC799}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
